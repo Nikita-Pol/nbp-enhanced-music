@@ -65,7 +65,7 @@ public class ModAmbientSounds {
                 Biomes.OLD_GROWTH_BIRCH_FOREST, Biomes.CHERRY_GROVE, Biomes.TAIGA, Biomes.OLD_GROWTH_PINE_TAIGA,
                 Biomes.SWAMP, Biomes.OLD_GROWTH_SPRUCE_TAIGA, Biomes.SNOWY_TAIGA, Biomes.PALE_GARDEN, Biomes.JUNGLE,
                 Biomes.BAMBOO_JUNGLE, Biomes.SPARSE_JUNGLE, Biomes.MANGROVE_SWAMP, Biomes.SAVANNA,
-                Biomes.SAVANNA_PLATEAU, Biomes.WINDSWEPT_SAVANNA);
+                Biomes.SAVANNA_PLATEAU, Biomes.WINDSWEPT_SAVANNA, Biomes.DAPPLED_FOREST);
 
         track("a_walk_around_the_lake", Biomes.PALE_GARDEN, Biomes.DEEP_DARK, Biomes.SWAMP, Biomes.MANGROVE_SWAMP);
         track("across_the_fog_and_silence", Biomes.PALE_GARDEN, Biomes.DEEP_DARK);
@@ -79,7 +79,7 @@ public class ModAmbientSounds {
         vanilla("music.overworld.dripstone_caves", Biomes.DRIPSTONE_CAVES);
         vanilla("music.overworld.lush_caves", Biomes.LUSH_CAVES);
         vanilla("music.overworld.cherry_grove", Biomes.CHERRY_GROVE);
-        vanilla("music.overworld.forest", Biomes.FOREST, Biomes.BIRCH_FOREST, Biomes.OLD_GROWTH_BIRCH_FOREST);
+        vanilla("music.overworld.forest", Biomes.FOREST, Biomes.BIRCH_FOREST, Biomes.OLD_GROWTH_BIRCH_FOREST, Biomes.DAPPLED_FOREST);
         vanilla("music.overworld.flower_forest", Biomes.FLOWER_FOREST);
         vanilla("music.overworld.jungle", Biomes.JUNGLE);
         vanilla("music.overworld.bamboo_jungle", Biomes.BAMBOO_JUNGLE);
