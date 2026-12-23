@@ -30,10 +30,10 @@
 	],
 	"depends": {
 		"fabricloader": ">=0.19.5",
-		"minecraft": "~26.2",
+		"minecraft": "~26.3",
 		"java": ">=25",
 		"fabric-api": "*",
-		"cloth-config": ">=26.2.171"
+		"cloth-config": ">=26.3.172"
 	},
 	"suggests": {
 		"modmenu": "*",
