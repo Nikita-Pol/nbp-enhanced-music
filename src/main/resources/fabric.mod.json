@@ -1,0 +1,42 @@
+{
+	"schemaVersion": 1,
+	"id": "nbp-enhanced-music",
+	"version": "${version}",
+	"name": "NikiBroPol Enhanced Music",
+	"description": "Adds NikiBroPol tracks to the background music of vanilla biomes.",
+	"authors": [
+		"NikiBroPol"
+	],
+	"contact": {
+		"homepage": "https://www.youtube.com/@NikiBroPol",
+		"sources": ""
+	},
+	"license": "MIT-License",
+	"icon": "assets/nbp-enhanced-music/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"net.nikibropol.nbpenhancedmusic.NBPEnhancedMusicClient"
+		],
+		"fabric-datagen": [
+			"net.nikibropol.nbpenhancedmusic.NBPEnhancedMusicDataGenerator"
+		],
+		"modmenu": [
+			"net.nikibropol.nbpenhancedmusic.config.ModMenuIntegration"
+		]
+	},
+	"mixins": [
+		"nbp-enhanced-music.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*",
+		"cloth-config": ">=26.2.171"
+	},
+	"suggests": {
+		"modmenu": "*",
+		"nbp-vanilla-plus": "*"
+	}
+}
