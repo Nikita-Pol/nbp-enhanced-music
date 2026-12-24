@@ -56,9 +56,9 @@ public class ModAmbientSounds {
         track("it_feels_like_the_end_of_the_story", Biomes.THE_END,
                 Biomes.END_BARRENS, Biomes.END_HIGHLANDS, Biomes.END_MIDLANDS, Biomes.SMALL_END_ISLANDS);
         track("time_to_break_the_ice", Biomes.SNOWY_BEACH, Biomes.SNOWY_TAIGA, Biomes.SNOWY_PLAINS, Biomes.SNOWY_SLOPES,
-                Biomes.ICE_SPIKES, Biomes.FROZEN_OCEAN, Biomes.FROZEN_PEAKS, Biomes.FROZEN_RIVER, Biomes.DEEP_FROZEN_OCEAN);
+                Biomes.ICE_SPIKES, Biomes.FROZEN_OCEAN, Biomes.FROZEN_PEAKS, Biomes.FROZEN_RIVER, Biomes.DEEP_FROZEN_OCEAN, Biomes.ICE_CAVES);
         track("crystallized_caves_minecraft", Biomes.ICE_SPIKES, Biomes.FROZEN_PEAKS, Biomes.SNOWY_SLOPES,Biomes.SNOWY_BEACH,
-                Biomes.FROZEN_OCEAN, Biomes.DEEP_FROZEN_OCEAN, Biomes.FROZEN_RIVER, Biomes.DRIPSTONE_CAVES);
+                Biomes.FROZEN_OCEAN, Biomes.DEEP_FROZEN_OCEAN, Biomes.FROZEN_RIVER, Biomes.DRIPSTONE_CAVES, Biomes.ICE_CAVES);
 
         track("ambient_sleeping_forest",
                 Biomes.FOREST, Biomes.BIRCH_FOREST, Biomes.DARK_FOREST, Biomes.FLOWER_FOREST, Biomes.WINDSWEPT_FOREST,
@@ -77,6 +77,7 @@ public class ModAmbientSounds {
         vanilla("music.overworld.deep_dark", Biomes.DEEP_DARK);
         vanilla("music.overworld.swamp", Biomes.SWAMP, Biomes.MANGROVE_SWAMP);
         vanilla("music.overworld.dripstone_caves", Biomes.DRIPSTONE_CAVES);
+        vanilla("music.overworld.sulfur_caves", Biomes.ICE_CAVES);
         vanilla("music.overworld.lush_caves", Biomes.LUSH_CAVES);
         vanilla("music.overworld.cherry_grove", Biomes.CHERRY_GROVE);
         vanilla("music.overworld.forest", Biomes.FOREST, Biomes.BIRCH_FOREST, Biomes.OLD_GROWTH_BIRCH_FOREST, Biomes.DAPPLED_FOREST);
